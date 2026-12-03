@@ -1,0 +1,24 @@
+{
+  "google_tv_and_android_tv": {
+    "com.google.android.videos": "Google Play Movies / TV (Safe to disable if unused)",
+    "com.google.android.music": "Legacy Google Play Music",
+    "com.google.android.feedback": "Google Market Feedback Agent (Telemetry)",
+    "com.google.android.partnersetup": "Google Partner Setup (Preinstalled partner bloat)",
+    "com.android.printspooler": "Print Spooler (Unnecessary on TVs, saves RAM)"
+  },
+  "xiaomi_patchwall": {
+    "com.mitv.tvhome": "Xiaomi PatchWall Ad Launcher (ONLY disable AFTER installing Projectivy Launcher)",
+    "com.xiaomi.mitv.shop": "Xiaomi Shopping App",
+    "com.miui.analytics": "MIUI Background Analytics & Tracking",
+    "com.xiaomi.mircs": "Xiaomi Background Telemetry Service"
+  },
+  "tcl_and_hisense": {
+    "com.tcl.partnercustomizer": "TCL Partner Ad Customizer",
+    "com.tcl.messagebox": "TCL Pop-up Notification Ads",
+    "com.hisense.novatek.ad": "Hisense Background Ad Service"
+  },
+  "sony_bravia": {
+    "com.sony.dtv.braviasyncservice": "Sony Promotional Services (Safe if HDMI-CEC not used)",
+    "com.sony.dtv.demomode": "Store Demo Mode (Reclaims storage)"
+  }
+}
